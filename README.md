@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I’m Alhassan Alali 👋
 
-<!--
-**AHA-43/AHA-43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Information Systems student at King Faisal University, interested in connecting business needs with practical digital solutions.
 
-Here are some ideas to get you started:
+## Areas of interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Business analysis and systems analysis
+- Data analysis, reporting and business intelligence
+- Digital solutions for operations, quality and training
+
+## Featured project
+
+[**Ratio Quality**](https://github.com/AHA-43/Ratio-quality) — a quality inspection and reporting system for coffee shop operations, supporting branch visits and corrective actions.
+
+## Tools and learning
+
+SQL · Power BI · Excel · GitHub
+
+I’m continuing to develop my skills through hands-on projects and learning.
